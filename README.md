@@ -13,8 +13,6 @@ Developed as part of the EE101 course at Boğaziçi University, the project comb
 
 The circuit converts an AC input into a nominal 4.7 V DC output using a full-wave bridge rectifier, a capacitor filter, and a Zener voltage regulator.
 
-![PCB Prototype](images/pcb-front.jpeg)
-
 ## System Architecture
 
 ![Circuit Overview](images/circuit-overview.png)
@@ -49,15 +47,11 @@ The circuit was designed and simulated using OrCAD and PSpice.
 
 The circuit schematic was converted into a PCB layout, considering component placement, electrical connections, and copper trace routing.
 
-![PCB Routing](images/pcb-routing.jpeg)
+![PCB Routing](images/pcb-routing.jpg)
 
 ### PCB Design Iterations
 
-![PCB Design 1](images/pcb-design-1.jpg)
-
-![PCB Design 2](images/pcb-design-2.jpg)
-
-![PCB Design 3](images/pcb-design-3.jpg)
+![PCB Design 1](images/pcb-design.jpg)
 
 ## Physical Implementation
 
@@ -75,17 +69,17 @@ The manufacturing process included:
 
 ### Component Side
 
-![PCB Front](images/pcb-front.jpeg)
+![PCB Front](images/pcb-front.jpg)
 
 ### Copper and Soldering Side
 
-![PCB Back](images/pcb-back.jpeg)
+![PCB Back](images/pcb-back.jpg)
 
 ## Circuit Simulation
 
 Transient analysis was performed using PSpice to evaluate the output voltage and the behavior of the voltage regulation circuit.
 
-![Simulation Results](images/simulation-results.jpeg)
+![Simulation Results](images/simulation-results.jpg)
 
 The simulated DC output voltage was approximately 4.65 V.
 
@@ -93,7 +87,7 @@ The simulated DC output voltage was approximately 4.65 V.
 
 The fabricated PCB was tested in the electronics laboratory using digital multimeters.
 
-![Experimental Testing](images/experimental-test.jpeg)
+![Experimental Testing](images/experimental-test.jpg)
 
 ### Simulation vs. Experimental Results
 
